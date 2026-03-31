@@ -12,6 +12,9 @@ public class ClassB {
 		
         System.out.println("Hello from Class B!");
         System.out.println("1.2"); 
+        System.out.println("1.3");
+        System.out.println("1.4");
+        System.out.println("version4 vs code");
     }
     
 }
